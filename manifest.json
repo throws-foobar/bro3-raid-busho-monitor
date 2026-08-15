@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "討伐戦 幻影武将モニター (Raid Busho Monitor)",
+  "version": "1.0.0",
+  "description": "討伐戦検索ページを一定間隔で自動チェックし、条件に合致した幻影武将をバナー表示。詳細リンクから並び替え・フィルタ済みのスロットセット画面へワンクリックで遷移できます。",
+  "permissions": ["storage"],
+  "host_permissions": ["https://*.3gokushi.jp/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://*.3gokushi.jp/*"],
+      "js": ["content.js"],
+      "css": ["style.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

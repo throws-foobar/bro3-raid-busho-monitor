@@ -4,7 +4,8 @@
 
 戦闘まで自動化してしまうと運営さんにBANされる恐れがあるため、あくまでもブラウザの自動リロードの代替としての機能のみです。
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/85ffe434-5279-49f0-9f29-e3d165331e34" />
+
+<img width="420" height="637" alt="image" src="https://github.com/user-attachments/assets/eff9158c-4359-49de-8e78-b3e799e067b4" />
 
 ## 概要
 

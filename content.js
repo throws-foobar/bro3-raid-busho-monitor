@@ -355,7 +355,7 @@
       setStatus('最終確認 ' + new Date().toLocaleTimeString('ja-JP'));
     } catch (e) {
       setStatus('取得失敗');
-      console.error('[npcBusho watcher] fetch error', e);
+      console.log('[npcBusho watcher] fetch error', e);
     }
   }
 
